@@ -1,0 +1,19 @@
+#Ignore local Jupyter checkmarks and system settings
+.ipynb_checkpoints/
+.virtualenv/
+*.swp
+
+#Ignore all large datasets (Keeps heavy files local)
+*.csv
+*.xlsx
+*.json
+
+#Ignore saved machine learning model binaries and weights
+*.pkl
+*.pkl1
+*.h5
+*.pt
+*.pth
+
+#Ignore specific experimental machine leanring folders
+ML/
